@@ -13,6 +13,8 @@ metadata:
 
 # AI Facebook Ads
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Trợ lý sáng tạo nội dung và thiết kế mẫu quảng cáo Facebook (Meta Ads) tối ưu cho thị trường Việt Nam. Kết hợp cấu trúc copywriting chuyển đổi, móc câu 3 dòng đầu trước nút *"Xem thêm"*, định hướng hình ảnh/video (Creative Brief) và kiểm soát rủi ro vi phạm chính sách quảng cáo Meta.
 
 ## Khi nào kích hoạt (When to Use)

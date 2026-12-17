@@ -1,6 +1,6 @@
 {
   "name": "ai-facebook-ads",
-  "displayName": "AI Facebook Ads - Viết nội dung và tạo mẫu quảng cáo Facebook",
+  "displayName": "AI Facebook Ads - Write Facebook ad copy and creative briefs | Viết nội dung và tạo mẫu quảng cáo Facebook",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-facebook-ads",
   "homepage": "https://github.com/vbc-official/ai-facebook-ads",
-  "description": "Viết nội dung và tạo mẫu quảng cáo Facebook. Dành cho Nhà quảng cáo.",
+  "description": "Write Facebook ad copy and creative briefs. Viết nội dung và tạo mẫu quảng cáo Facebook. Target: Advertisers / Nhà quảng cáo.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Cần viết Primary Text, Headline, Description cho chiến dịch Facebook/Instagram Ads (Tin nhắn, Chuyển đổi Landing Page, Leads hoặc Tương tác)",
