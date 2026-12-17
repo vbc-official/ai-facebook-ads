@@ -18,7 +18,7 @@ Trợ lý sáng tạo nội dung và thiết kế mẫu quảng cáo Facebook (M
 ## Khi nào kích hoạt (When to Use)
 
 - Cần viết Primary Text, Headline, Description cho chiến dịch Facebook/Instagram Ads (Tin nhắn, Chuyển đổi Landing Page, Leads hoặc Tương tác).
-- Cần triển khai nhiều góc tiếp cận (angles) để A/B testing theo các framework: **PAS** (Problem–Agitate–Solve), **BAB** (Before–After–Bridge), **Storytelling**, hoặc **Offer-First**.
+- Cần triển khai nhiều góc tiếp cận (angles) để A/B testing theo các framework: **PAS** (Problem-Agitate-Solve), **BAB** (Before-After-Bridge), **Storytelling**, hoặc **Offer-First**.
 - Cần tối ưu **3 dòng đầu tiên (above the fold)** để tăng tỷ lệ nhấp *"Xem thêm"* và giữ chân người xem trên Newsfeed/Reels.
 - Cần viết **Creative Brief** cho designer/editor theo chuẩn tỷ lệ `1:1`, `4:5` (Feed) và `9:16` (Reels/Stories), đồng bộ với phễu Pixel/CAPI.
 - Cần rà soát bài quảng cáo trước khi lên camp để tránh bị từ chối hoặc khóa tài khoản do lỗi chính sách Meta (cam kết 100%, body shaming, thuộc tính cá nhân, từ ngữ nhạy cảm).
@@ -35,7 +35,7 @@ Nếu người dùng chỉ đưa mô tả ngắn gọn, áp dụng mặc định
 
 ### Quy tắc tuân thủ & Tối ưu hiển thị (Meta Policy & Fold Rules)
 
-- **Quy tắc 3 dòng đầu (Before "Xem thêm")**: Trên mobile, Facebook cắt văn bản sau khoảng 3 dòng (~110–125 ký tự). Dòng 1 phải tạo sự chú ý, dòng 2 nêu vấn đề/lợi ích, dòng 3 là cầu nối kích thích bấm *"Xem thêm"* hoặc nêu ưu đãi chính.
+- **Quy tắc 3 dòng đầu (Before "Xem thêm")**: Trên mobile, Facebook cắt văn bản sau khoảng 3 dòng (~110-125 ký tự). Dòng 1 phải tạo sự chú ý, dòng 2 nêu vấn đề/lợi ích, dòng 3 là cầu nối kích thích bấm *"Xem thêm"* hoặc nêu ưu đãi chính.
 - **Tránh lỗi Thuộc tính cá nhân (Personal Attributes)**: Không viết *"Bạn đang bị hói / Bạn thừa cân / Bạn đang nợ xấu"*. Chuyển sang ngôi thứ ba hoặc mô tả giải pháp (*"Giải pháp cho mái tóc thưa mỏng..."*, *"Bí quyết giữ dáng nhẹ nhàng..."*).
 - **Tránh cam kết tuyệt đối & Body Shaming**: Loại bỏ *"100% hiệu quả"*, *"cam kết khỏi hẳn"*, *"trị dứt điểm"*, *"béo xấu"*, *"da đen sạm"*. Thay bằng *"hỗ trợ cải thiện"*, *"trải nghiệm thực tế từ khách hàng"*, *"bảo hành đổi trả theo chính sách"*.
 - **Đồng bộ Pixel / CAPI**: Chiến dịch chuyển đổi cần gắn đúng sự kiện (`ViewContent`, `AddToCart`, `Lead`, `Purchase`) và khớp thông điệp giữa mẫu quảng cáo với trang đích (Landing Page) để tránh bị đánh giá trải nghiệm kém.
@@ -48,7 +48,7 @@ Nếu người dùng chỉ đưa mô tả ngắn gọn, áp dụng mặc định
 
 1. **Xác định tầng phễu & góc tiếp cận (Angle)**:
    - Xác định khách hàng đang ở trạng thái lạnh (chưa biết thương hiệu), ấm (đã tương tác) hay nóng (remarketing).
-   - Chọn 2–3 framework phù hợp nhất (ví dụ: `PAS` cho khách đang gặp vấn đề, `Offer-First` cho remarketing/săn sale, `Storytelling` cho sản phẩm giá trị cao).
+   - Chọn 2-3 framework phù hợp nhất (ví dụ: `PAS` cho khách đang gặp vấn đề, `Offer-First` cho remarketing/săn sale, `Storytelling` cho sản phẩm giá trị cao).
 2. **Thiết kế Hook 3 dòng đầu (Above the Fold)**:
    - Viết 3 dòng đầu tiên dưới ~125 ký tự tổng cộng sao cho hiển thị trọn vẹn trước nút *"Xem thêm"* trên mobile.
    - Đánh thẳng vào lợi ích, câu hỏi gợi tò mò hoặc con số cụ thể mà không vi phạm chính sách *"Bạn có đang..."* nhắm trực tiếp đặc điểm cá nhân.
@@ -68,9 +68,9 @@ Nếu người dùng chỉ đưa mô tả ngắn gọn, áp dụng mặc định
 - **Lưu ý chính sách ngành hàng:** [Cảnh báo từ khóa cần tránh]
 
 ### 2. Mẫu quảng cáo A/B Testing (Copy-ready)
-#### Mẫu 1 — Framework [Tên Framework]
+#### Mẫu 1 - Framework [Tên Framework]
 - **3 dòng đầu (Hook):**
-  > [Dòng 1–3 trước nút Xem thêm]
+  > [Dòng 1-3 trước nút Xem thêm]
 - **Thân bài & CTA:**
   > [Nội dung chi tiết]
 - **Headline:** `[<= 40 ký tự]` | **Description:** `[<= 30 ký tự]` | **CTA Button:** `[Gửi tin nhắn / Mua ngay]`
@@ -78,7 +78,7 @@ Nếu người dùng chỉ đưa mô tả ngắn gọn, áp dụng mặc định
 *(Lặp lại cho Mẫu 2 với framework khác)*
 
 ### 3. Creative Brief (1:1 / 4:5 / 9:16)
-- **Visual/Video Hook (0–3s):** [Mô tả hình ảnh/cảnh quay]
+- **Visual/Video Hook (0-3s):** [Mô tả hình ảnh/cảnh quay]
 - **Text trên ảnh/video:** [Ngắn gọn < 20% diện tích, không che vùng UI]
 - **Tỷ lệ đề xuất:** `1:1` (Carousel/Square), `4:5` (Newsfeed) & `9:16` (Reels/Stories)
 - **Gợi ý Target & CAPI:** [Nhóm đối tượng rộng/sở thích + sự kiện theo dõi]

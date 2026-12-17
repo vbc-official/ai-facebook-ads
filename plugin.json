@@ -1,6 +1,6 @@
 {
   "name": "ai-facebook-ads",
-  "displayName": "AI Facebook Ads (AI-24) — Viết nội dung và tạo mẫu quảng cáo Facebook",
+  "displayName": "AI Facebook Ads - Viết nội dung và tạo mẫu quảng cáo Facebook",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -12,7 +12,7 @@
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Cần viết Primary Text, Headline, Description cho chiến dịch Facebook/Instagram Ads (Tin nhắn, Chuyển đổi Landing Page, Leads hoặc Tương tác)",
-    "Cần triển khai nhiều góc tiếp cận (angles) để A/B testing theo các framework: PAS (Problem–Agitate–Solve), BAB (Before–After–Bridge), Storytelling, hoặc Offer-First",
+    "Cần triển khai nhiều góc tiếp cận (angles) để A/B testing theo các framework: PAS (Problem-Agitate-Solve), BAB (Before-After-Bridge), Storytelling, hoặc Offer-First",
     "Cần tối ưu 3 dòng đầu tiên (above the fold) để tăng tỷ lệ nhấp *\"Xem thêm\"* và giữ chân người xem trên Newsfeed/Reels"
   ]
 }
