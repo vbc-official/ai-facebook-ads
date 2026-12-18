@@ -1,7 +1,7 @@
 ---
 name: ai-facebook-ads
 description: >-
-  Use when applying AI Facebook Ads: Viết nội dung quảng cáo Facebook (Meta Ads) theo các framework chuyển đổi cao (PAS, BAB, Storytelling, Offer-First), tối ưu 3 dòng đầu trước nút Xem thêm, kèm creative brief đa tỷ lệ và kiểm tra tuân thủ chính sách quảng cáo Facebook.
+  Use when you need to write Facebook ad copy and creative briefs | Kích hoạt khi cần viết nội dung và tạo mẫu quảng cáo Facebook.
 ---
 
 # AI Facebook Ads

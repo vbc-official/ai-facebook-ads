@@ -56,6 +56,14 @@ Copy `skills/ai-facebook-ads/` into `~/.gemini/config/skills/`, `~/.claude/skill
 - *"Cần triển khai nhiều góc tiếp cận (angles) để A/B testing theo các framework: PAS (Problem-Agitate-Solve), BAB (Before-After-Bridge), Storytelling, hoặc Offer-First"*
 - *"Cần tối ưu 3 dòng đầu tiên (above the fold) để tăng tỷ lệ nhấp *"Xem thêm"* và giữ chân người xem trên Newsfeed/Reels"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Write Facebook ad copy and creative briefs
+- **Target Audience:** Advertisers
+- **Operating Manual:** See [skills/ai-facebook-ads/SKILL.md](./skills/ai-facebook-ads/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-facebook-ads to write Facebook ad copy and creative briefs."*
+
 ---
 
 ## License / Giấy phép
