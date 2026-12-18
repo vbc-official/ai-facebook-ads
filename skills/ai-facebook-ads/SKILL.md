@@ -1,14 +1,7 @@
 ---
 name: ai-facebook-ads
-description: Viết nội dung quảng cáo Facebook (Meta Ads) theo các framework chuyển đổi cao (PAS, BAB, Storytelling, Offer-First), tối ưu 3 dòng đầu trước nút Xem thêm, kèm creative brief đa tỷ lệ và kiểm tra tuân thủ chính sách quảng cáo Facebook.
-metadata:
-  code: AI-24
-  title: "AI Facebook Ads"
-  group: "Việt Nam"
-  priority: null
-  target_users: "Nhà quảng cáo"
-  menu_categories: ["Marketing", "E-commerce", "Made for Vietnam"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Facebook Ads: Viết nội dung quảng cáo Facebook (Meta Ads) theo các framework chuyển đổi cao (PAS, BAB, Storytelling, Offer-First), tối ưu 3 dòng đầu trước nút Xem thêm, kèm creative brief đa tỷ lệ và kiểm tra tuân thủ chính sách quảng cáo Facebook.
 ---
 
 # AI Facebook Ads
